@@ -1,5 +1,5 @@
-const cacheName='ridge-v1'
-const files=['./','index.html','style.css','app.js','woods.svg','192.png','512.png','apple.png','manifest.webmanifest','news.json']
+const cacheName='ridge-v2'
+const files=['./','index.html','style.css','app.js','alerts.js','woods.svg','192.png','512.png','apple.png','manifest.webmanifest','news.json']
 self.addEventListener('install',e=>e.waitUntil(
   caches.open(cacheName).then(c=>c.addAll(files)).then(()=>self.skipWaiting())
 ))
@@ -26,4 +26,17 @@ self.addEventListener('fetch',e=>{
       return res.ok?res:cached||res
     }catch{return cached||Response.error()}
   })())
+})
+self.addEventListener('push',event=>{
+  const payload=event.data?.json()||{}
+  event.waitUntil(self.registration.showNotification(payload.title||'The Ridge',{
+    body:payload.body||'Open The Ridge to see updates.',
+    icon:'192.png',data:{url:payload.url},tag:payload.url||'ridge-test'
+  }))
+})
+self.addEventListener('notificationclick',event=>{
+  event.notification.close()
+  const url=new URL(event.notification.data?.url||'#alerts',self.registration.scope)
+  const allowed=['abc7chicago.com','patch.com','www.beverlyreview.net','bapa.org']
+  event.waitUntil(clients.openWindow(url.protocol==='https:'&&allowed.includes(url.hostname)?url.href:self.registration.scope+'#alerts'))
 })

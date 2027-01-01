@@ -10,13 +10,14 @@
 <link rel="apple-touch-icon" href="apple.png">
 <link rel="icon" href="192.png">
 <link rel="stylesheet" href="style.css">
+<script defer src="alerts.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
 <header><div class="top">
 <button id="home" aria-label="The Ridge home"><img src="192.png" alt="">The Ridge</button>
 <nav></nav>
-<div class="tools"><button id="search" aria-label="Search news"></button><button id="refresh" aria-label="Check for updates"></button></div>
+<div class="tools"><button id="bell" aria-label="Breaking news alerts"></button><button id="search" aria-label="Search news"></button><button id="refresh" aria-label="Check for updates"></button></div>
 </div></header>
 <main>
 <div id="date"></div>
@@ -24,6 +25,7 @@
 <div id="places" aria-label="Filter by area"></div>
 <div id="status" role="status"></div>
 <div id="content"></div>
+<footer><button id="sources">Sources &amp; about</button></footer>
 </main>
 <div id="toast" role="status"></div>
 </body></html>

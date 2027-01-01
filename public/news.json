@@ -1,7 +1,405 @@
 {
-  "updated": "2027-01-01T06:53:33.497553+00:00",
-  "failed": [],
+  "updated": "2027-01-01T18:30:58.940721+00:00",
+  "checked": {
+    "villager": "2027-01-01T18:30:56.832461+00:00",
+    "openings": "2027-01-01T18:30:56.832461+00:00",
+    "spotlight": "2027-01-01T18:30:56.832461+00:00",
+    "dining": "2027-01-01T18:30:56.832461+00:00",
+    "business": "2027-01-01T18:30:56.832461+00:00",
+    "patch": "2027-01-01T18:30:56.832461+00:00",
+    "morgan-park": "2027-01-01T18:30:56.832461+00:00",
+    "beverly": "2027-01-01T18:30:56.832461+00:00",
+    "mt-greenwood": "2027-01-01T18:30:56.832461+00:00",
+    "blue-island": "2027-01-01T18:30:56.832461+00:00",
+    "BAPA": "2027-01-01T18:30:56.832461+00:00",
+    "Blue Island Chamber": "2027-01-01T18:30:56.832461+00:00",
+    "RI": "2027-01-01T18:30:56.832461+00:00",
+    "ME": "2027-01-01T18:30:56.832461+00:00"
+  },
+  "failed": [
+    "review"
+  ],
+  "events": [
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-02-04T12:00:00-06:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "BAPA",
+      "title": "Community Health Expo",
+      "date": "2027-02-06T12:00:00-06:00",
+      "url": "https://bapa.org/community-health-expo/",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-03-04T12:00:00-06:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Best of Blue Island Awards & 75th Anniversary Celebration",
+      "date": "2027-03-13T12:00:00-06:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-04-01T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "BAPA",
+      "title": "Clean & Green",
+      "date": "2027-04-24T12:00:00-05:00",
+      "url": "https://bapa.org/events/clean-green/",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-05-06T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Mai Fest",
+      "date": "2027-05-08T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "BAPA",
+      "title": "Beverly Hills/ Morgan Park Home Tour",
+      "date": "2027-05-16T12:00:00-05:00",
+      "url": "https://bapa.org/home-tour/",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "event": true
+    },
+    {
+      "source": "BAPA",
+      "title": "Ridge Run",
+      "date": "2027-05-31T12:00:00-05:00",
+      "url": "https://bapa.org/ridgerun/",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "event": true
+    },
+    {
+      "source": "BAPA",
+      "title": "Memorial Day Parade",
+      "date": "2027-05-31T12:00:00-05:00",
+      "url": "https://bapa.org/memorial-day-parade-2/",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-06-03T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Golf Outing",
+      "date": "2027-06-04T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-07-01T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Blue Island 4th of July Parade & Fireworks",
+      "date": "2027-07-04T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "BAPA",
+      "title": "Beverly Hills/ Morgan Park Garden Walk",
+      "date": "2027-07-11T12:00:00-05:00",
+      "url": "https://bapa.org/garden-walk/",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-08-05T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-09-02T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "BIHS House Walk",
+      "date": "2027-09-19T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-10-07T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-11-04T12:00:00-05:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "BAPA",
+      "title": "Laugh Where You Live",
+      "date": "2027-11-05T12:00:00-05:00",
+      "url": "https://bapa.org/comedy-night/",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Small Business Saturday",
+      "date": "2027-11-27T12:00:00-06:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Coffee & Conversation",
+      "date": "2027-12-02T12:00:00-06:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Blue Island Kringle Mart & Light Parade",
+      "date": "2027-12-04T12:00:00-06:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    },
+    {
+      "source": "Blue Island Chamber",
+      "title": "Holiday Party",
+      "date": "2027-12-16T12:00:00-06:00",
+      "url": "https://blueislandchamber.org/meetings/",
+      "areas": [
+        "Blue Island"
+      ],
+      "event": true
+    }
+  ],
+  "rail": {
+    "RI": {
+      "checked": "2027-01-01T18:30:58.940721+00:00",
+      "notices": [
+        {
+          "title": "RID - 115th St./Morgan Park Station Construction",
+          "detail": "The south parking lot at the 115th St/Morgan Park station remains closed due to construction. Station construction is expected to continue through Spring 2027. The station remains ADA accessible. Metra will provide updates once construction is complete.",
+          "end": null
+        },
+        {
+          "title": "Modified Metra Train Service New Year's Eve and New Year's Day",
+          "detail": "Metra trains will be operating on a modified schedule for New Year's Eve and a Sunday/Holiday schedule for New Year's Day. Metra will offer free rides on all trains arriving at or departing from Metra's downtown stations after 6 p.m. on New Year's Eve. Alcohol will be banned on all trains after 7 p.m. on New Year's Eve. Visit metra.com/schedules for train schedule information.",
+          "end": null
+        }
+      ]
+    },
+    "ME": {
+      "checked": "2027-01-01T18:30:58.940721+00:00",
+      "notices": [
+        {
+          "title": "Modified Metra Train Service New Year's Eve and New Year's Day",
+          "detail": "Metra trains will be operating on a modified schedule for New Year's Eve and a Sunday/Holiday schedule for New Year's Day. Metra will offer free rides on all trains arriving at or departing from Metra's downtown stations after 6 p.m. on New Year's Eve. Alcohol will be banned on all trains after 7 p.m. on New Year's Eve. Visit metra.com/schedules for train schedule information.",
+          "end": null
+        },
+        {
+          "title": "MED Ivanhoe Elevator is Back in Service",
+          "detail": "The Ivanhoe elevator is back in-service.",
+          "end": null
+        }
+      ]
+    }
+  },
   "items": [
+    {
+      "source": "The Villager",
+      "title": "‘Linked Soles’ Can Help Solve the Problem of Matching Socks",
+      "url": "https://bapa.org/linked-soles-can-help-solve-the-problem-of-matching-socks/",
+      "date": "2027-01-01T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/LinkedSoles-Feature.png",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Old House Lecture Series Highlights Chicago’s Efforts to ‘Get the Lead Out’",
+      "url": "https://bapa.org/old-house-lecture-series-highlights-chicagos-efforts-to-get-the-lead-out/",
+      "date": "2027-01-01T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/IMG_1109.jpeg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "BAPA Business Program: Chesterfield Awning Company Continues to Thrive Under New Ownership",
+      "url": "https://bapa.org/bapa-business-program-chesterfield-awning-company-continues-to-thrive-under-new-ownership/",
+      "date": "2027-01-01T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/Business-Spotlight-Chesterfield-Awning.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "business": true,
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Orchids & Onions",
+      "url": "https://bapa.org/orchids-onions-3/",
+      "date": "2027-01-01T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/BAPA-logo.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Ask Annie: Finding Warmth in the Winter Months",
+      "url": "https://bapa.org/ask-annie-finding-warmth-in-the-winter-months/",
+      "date": "2027-01-01T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/Ask-Annie.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "BAPA at 80: The Influences That Led the Organization’s Birth",
+      "url": "https://bapa.org/bapa-at-80-the-influences-that-led-the-organizations-birth/",
+      "date": "2027-01-01T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/BAPA-at-80-1.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "opening": false,
+      "breaking": false
+    },
     {
       "source": "ABC7 Chicago",
       "title": "Man dies after Morgan Park house fire: CFD",
@@ -10,7 +408,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/20203505_122826-wls-morgan-park-fire-10pvo-vid.jpg",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": true
     },
     {
       "source": "Patch",
@@ -21,7 +421,11 @@
       "areas": [
         "Beverly Hills",
         "Mount Greenwood"
-      ]
+      ],
+      "business": true,
+      "reportedOpening": false,
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "Patch",
@@ -29,7 +433,9 @@
       "url": "https://patch.com/illinois/beverly-mtgreenwood/local-activist-groups-hit-streets-protest-u-s-air-strikes-cuba",
       "date": "2026-12-29T22:14:27+00:00",
       "image": "https://patch.com/img/cdn20/users/44719/20261229/051426/styles/patch_image/public/img-6558___29170738189.jpg",
-      "areas": []
+      "areas": [],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -37,7 +443,9 @@
       "url": "https://www.beverlyreview.net/news/community_news/article_8f8613b2-0ca3-4ba2-a3c7-670afbe3bea0.html",
       "date": "2026-12-29T18:51:00+00:00",
       "image": "https://bloximages.newyork1.vip.townnews.com/beverlyreview.net/content/tncms/assets/v3/editorial/2/7d/27d79f9a-6bd6-11e7-bc4f-079cf7f15e04/596e3746e5be7.image.jpg?resize=300%2C234",
-      "areas": []
+      "areas": [],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -47,7 +455,9 @@
       "image": "",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -57,7 +467,9 @@
       "image": "",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -65,7 +477,9 @@
       "url": "https://www.beverlyreview.net/news/community_news/article_acae64c6-9c05-4a5a-a75c-b40fdda9bfd9.html",
       "date": "2026-12-29T18:11:00+00:00",
       "image": "https://bloximages.newyork1.vip.townnews.com/beverlyreview.net/content/tncms/assets/v3/editorial/c/3c/c3ce15cd-1c0d-4881-9cd3-9673395c4627/6ace378a52701.image.jpg?crop=812%2C812%2C343%2C417&resize=300%2C300&order=crop%2Cresize",
-      "areas": []
+      "areas": [],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -73,7 +487,9 @@
       "url": "https://www.beverlyreview.net/news/community_news/article_ff043620-39f5-417d-aeb8-a7d15f04969e.html",
       "date": "2026-12-29T18:10:00+00:00",
       "image": "",
-      "areas": []
+      "areas": [],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -83,7 +499,9 @@
       "image": "https://bloximages.newyork1.vip.townnews.com/beverlyreview.net/content/tncms/assets/v3/editorial/0/29/029d4214-5dc3-4745-bf8c-22de01cb06d6/6b33e46533345.image.jpg?resize=300%2C200",
       "areas": [
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -95,7 +513,9 @@
         "Beverly Hills",
         "Morgan Park",
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -105,7 +525,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/20203505_122826-wls-morgan-park-fire-10pvo-vid.jpg",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": true
     },
     {
       "source": "Patch",
@@ -115,7 +537,11 @@
       "image": "https://patch.com/img/cdn20/users/44719/20261228/030758/styles/patch_image/public/rainbow-cone-stock-3___28150206424.jpg",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "business": true,
+      "reportedOpening": false,
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "Patch",
@@ -123,7 +549,9 @@
       "url": "https://patch.com/illinois/beverly-mtgreenwood/anti-war-groups-plan-emergency-hands-cuba-protest-monday-federal-plaza",
       "date": "2026-12-28T18:51:56+00:00",
       "image": "https://patch.com/img/cdn20/users/44719/20261228/015154/styles/patch_image/public/img-3365___28133315089.jpg",
-      "areas": []
+      "areas": [],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "Patch",
@@ -133,7 +561,9 @@
       "image": "https://patch.com/img/cdn20/users/44719/20261224/030034/styles/patch_image/public/portraits-1-1___24144440997.jpg",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -143,7 +573,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/20189132_122226-wls-leah-i57-hit-and-run-charges-6p-vid.jpg",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -151,7 +583,9 @@
       "url": "https://www.beverlyreview.net/news/community_news/article_d81998b8-a07e-4690-9e65-7ad8594a3078.html",
       "date": "2026-12-22T16:58:00+00:00",
       "image": "https://bloximages.newyork1.vip.townnews.com/beverlyreview.net/content/tncms/assets/v3/editorial/2/7d/27d79f9a-6bd6-11e7-bc4f-079cf7f15e04/596e3746e5be7.image.jpg?resize=300%2C234",
-      "areas": []
+      "areas": [],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -159,7 +593,9 @@
       "url": "https://www.beverlyreview.net/news/community_news/article_b78415b5-c6b3-481e-af3d-b2cafe0b6e9e.html",
       "date": "2026-12-22T16:57:00+00:00",
       "image": "",
-      "areas": []
+      "areas": [],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "The Beverly Review",
@@ -169,7 +605,9 @@
       "image": "https://bloximages.newyork1.vip.townnews.com/beverlyreview.net/content/tncms/assets/v3/editorial/5/d2/5d28127c-5303-42f1-af3f-0756fd974aec/6b2a97f675fc4.image.jpg?crop=810%2C810%2C160%2C3&resize=300%2C300&order=crop%2Cresize",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "Patch",
@@ -179,7 +617,11 @@
       "image": "https://patch.com/img/cdn20/shutterstock/44719/20261221/051838/styles/patch_image/public/shutterstock-2451710213___21171622150.jpg",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "business": true,
+      "reportedOpening": false,
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "Patch",
@@ -187,7 +629,9 @@
       "url": "https://patch.com/illinois/beverly-mtgreenwood/former-cook-county-sheriff-michael-sheahan-dies-83",
       "date": "2026-12-21T15:23:25+00:00",
       "image": "https://patch.com/img/cdn20/users/23507087/20261221/102324/styles/patch_image/public/6a5cf268b7a58da72d726d2d59765827-0-1797746193282-1___21102250432.png",
-      "areas": []
+      "areas": [],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -197,7 +641,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/20182906_122026-wls-i57-crash-5p-vo-vid.jpg",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -207,7 +653,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/20176812_121826-wls-hsu-grammy-educator-6p-vid.jpg",
       "areas": [
         "Blue Island"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -217,7 +665,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/20169926_121626-wls-jordan-grammy-teachers-430p-vid.jpg",
       "areas": [
         "Blue Island"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -227,7 +677,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/20119508_120426-wls-knowles-iteam-light-fight-430p-vid.jpg",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -237,7 +689,36 @@
       "image": "https://cdn.abcotvs.com/dip/images/20109215_120126-wls-jason-gold-bars-img.png",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Keep the Porch Light On: 80 Years of Neighbors. Help Write What Comes Next",
+      "url": "https://bapa.org/keep-the-porch-light-on-80-years-of-neighbors-help-write-what-comes-next/",
+      "date": "2026-12-01T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/year-end-giving-2026.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "BAPA Business Beat",
+      "url": "https://bapa.org/bapa-business-beat/",
+      "date": "2026-12-01T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/IMG_9330-1-scaled.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "reportedOpening": true,
+      "opening": true,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -247,7 +728,9 @@
       "image": "",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -257,7 +740,9 @@
       "image": "",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -267,7 +752,24 @@
       "image": "https://cdn.abcotvs.com/dip/images/20004195_blue-island.jpg",
       "areas": [
         "Blue Island"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Adorned by M Offers Chance to Discover Vintage Items",
+      "url": "https://bapa.org/adorned-by-m-offers-chance-to-discover-vintage-items/",
+      "date": "2026-10-01T05:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/Business-Feature-Adorned-By-M-2.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "business": true,
+      "reportedOpening": true,
+      "opening": true,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -277,7 +779,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/19889261_092926-wls-schulte-osha-complaint-5p-vid.jpg",
       "areas": [
         "Blue Island"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -287,7 +791,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/19849375_091926-wls-stringer-beverly-crash-6avo-vid.jpg",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -297,7 +803,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/19837685_091526-wls-cate-district-130-cleanliness-concerns-10p-vid.jpg",
       "areas": [
         "Blue Island"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -307,7 +815,9 @@
       "image": "",
       "areas": [
         "Morgan Park"
-      ]
+      ],
+      "opening": false,
+      "breaking": true
     },
     {
       "source": "ABC7 Chicago",
@@ -319,7 +829,9 @@
         "Beverly Hills",
         "Morgan Park",
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -329,7 +841,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/19812166_090926-wls-beverly-carjack-430p-vo-vid.jpg",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -339,7 +853,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/19804034_090726-wls-minor-bookstore-owner-6p-vid.jpg",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -349,7 +865,51 @@
       "image": "",
       "areas": [
         "Blue Island"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Janson’s Drive-In, a Beverly/Morgan Park Time Capsule, Enjoys Iconic Status",
+      "url": "https://bapa.org/jansons-drive-in-a-beverly-morgan-park-time-capsule-enjoys-iconic-status/",
+      "date": "2026-08-05T05:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/IMG_9340.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "business": true,
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "The Alluring Graze: Brainchild of a Food Stylist",
+      "url": "https://bapa.org/the-alluring-graze-brainchild-of-a-food-stylist/",
+      "date": "2026-08-05T05:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/Business-Spotlight-The-Alluring-Graze.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "business": true,
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "Patch",
+      "title": "Still No End To The Rainbow After 100 Fabulous Years At Beverly's Original Rainbow Cone",
+      "url": "https://patch.com/illinois/beverly-mtgreenwood/still-no-end-rainbow-after-100-fabulous-years-beverlys-original-rainbow",
+      "date": "2026-07-31T16:37:56+00:00",
+      "image": "https://patch.com/img/cdn20/users/44719/20260731/123754/styles/patch_image/public/rainbow-cone-stock-1___31122008408.jpg",
+      "areas": [
+        "Beverly Hills"
+      ],
+      "business": true,
+      "reportedOpening": false,
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -359,7 +919,9 @@
       "image": "",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -369,7 +931,9 @@
       "image": "",
       "areas": [
         "Blue Island"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -379,7 +943,9 @@
       "image": "",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -389,7 +955,9 @@
       "image": "",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -399,7 +967,64 @@
       "image": "",
       "areas": [
         "Beverly Hills"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "Patch",
+      "title": "Dig For Vinyl Treasures, Snag Rare Releases At Local Indie Shops On Record Store Day",
+      "url": "https://patch.com/illinois/beverly-mtgreenwood/dig-vinyl-treasures-snag-rare-releases-local-indie-shops-record-store",
+      "date": "2026-04-17T22:12:32+00:00",
+      "image": "https://patch.com/img/cdn20/users/44719/20260417/064856/styles/patch_image/public/042024-ped-chicago-il-beverly-records-swanson-01___17184732247.jpg",
+      "areas": [
+        "Beverly Hills"
+      ],
+      "business": true,
+      "reportedOpening": false,
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "BAPA Business Program: Budget Blinds South Can Meet Your Window Treatment Needs",
+      "url": "https://bapa.org/bapa-business-program-budget-blinds-south-can-meet-your-window-treatment-needs/",
+      "date": "2026-04-01T05:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/Business-Spotlight-Budget-Blinds-2.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "business": true,
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Beverly Guitar Academy Opens, Offering Group Lessons Every Week",
+      "url": "https://bapa.org/beverly-guitar-academy-opens-offering-group-lessons-every-week/",
+      "date": "2026-04-01T05:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/BevGuitar_19.jpg",
+      "areas": [
+        "Beverly Hills"
+      ],
+      "business": true,
+      "opening": true,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Welcome to the Neighborhood, Cloud Medical Institute!",
+      "url": "https://bapa.org/welcome-to-the-neighborhood-cloud-medical-institute/",
+      "date": "2026-03-12T05:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/Cloud-Med.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "business": true,
+      "opening": true,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -409,7 +1034,9 @@
       "image": "",
       "areas": [
         "Blue Island"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -419,7 +1046,37 @@
       "image": "",
       "areas": [
         "Blue Island"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Island Furs Helps Keep Beverly/Morgan Park Warm Through Thick of Winter",
+      "url": "https://bapa.org/island-furs-helps-keep-beverly-morgan-park-warm-through-thick-of-winter/",
+      "date": "2026-02-03T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/Icon-Collection-Island-Furs-5-1.jpeg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "business": true,
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "BAPA Icon Collection: Calabria Imports Makes Regional Favorites in the Heart of Beverly/Morgan Park",
+      "url": "https://bapa.org/bapa-icon-collection-calabria-imports-makes-regional-favorites-in-the-heart-of-beverly-morgan-park/",
+      "date": "2026-01-05T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/Calabria_01.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "business": true,
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -429,7 +1086,23 @@
       "image": "https://cdn.abcotvs.com/dip/images/18305207_122125-wls-piekos-santa-breakfast-5p-vid.jpg",
       "areas": [
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "The Villager",
+      "title": "Milano’s Has Served Some of Our Favorite Neighborhood Pizzas for 40+ Years",
+      "url": "https://bapa.org/milanos-has-served-some-of-our-favorite-neighborhood-pizzas-for-40-years/",
+      "date": "2025-12-01T06:00:00+00:00",
+      "image": "https://bapa.org/wp-content/uploads/IMG_9675-scaled.jpg",
+      "areas": [
+        "Beverly Hills",
+        "Morgan Park"
+      ],
+      "business": true,
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -439,7 +1112,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/18151704_111325-wls-south-side-fire-11avo-vid.jpg",
       "areas": [
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": true
     },
     {
       "source": "ABC7 Chicago",
@@ -449,7 +1124,23 @@
       "image": "https://cdn.abcotvs.com/dip/images/17797878_091125-wls-horng-kirk-vigil-10p-vid.jpg",
       "areas": [
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
+    },
+    {
+      "source": "Patch",
+      "title": "Bold New Beer Collab 'Wind and Waves' Bridges Beverly’s Brick Bungalows To West Coastal Vibes",
+      "url": "https://patch.com/illinois/beverly-mtgreenwood/bold-new-beer-collab-wind-waves-bridges-beverly-s-brick-bungalows-west",
+      "date": "2025-07-16T20:27:58+00:00",
+      "image": "https://patch.com/img/cdn20/users/44719/20250716/042757/styles/patch_image/public/wind-and-waves___16162744345.jpg",
+      "areas": [
+        "Beverly Hills"
+      ],
+      "business": true,
+      "reportedOpening": false,
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -459,7 +1150,9 @@
       "image": "https://cdn.abcotvs.com/dip/images/16303578_050225-wls-bus-crash-11avo-vid.jpg",
       "areas": [
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -469,7 +1162,9 @@
       "image": "",
       "areas": [
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": false
     },
     {
       "source": "ABC7 Chicago",
@@ -479,7 +1174,9 @@
       "image": "",
       "areas": [
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": true
     },
     {
       "source": "ABC7 Chicago",
@@ -489,7 +1186,9 @@
       "image": "",
       "areas": [
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": true
     },
     {
       "source": "ABC7 Chicago",
@@ -499,7 +1198,9 @@
       "image": "",
       "areas": [
         "Mount Greenwood"
-      ]
+      ],
+      "opening": false,
+      "breaking": true
     }
   ]
 }
