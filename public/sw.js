@@ -1,30 +1,44 @@
-const cacheName='ridge-v2'
-const files=['./','index.html','style.css','app.js','alerts.js','woods.svg','192.png','512.png','apple.png','manifest.webmanifest','news.json']
-self.addEventListener('install',e=>e.waitUntil(
-  caches.open(cacheName).then(c=>c.addAll(files)).then(()=>self.skipWaiting())
-))
-self.addEventListener('activate',e=>e.waitUntil((async()=>{
-  for(const name of await caches.keys())if(name.startsWith('ridge-')&&name!==cacheName)await caches.delete(name)
-  await self.clients.claim()
+// Install a complete interface before retiring the previous one. Keep the
+// registration and push subscription intact across app updates.
+const cacheName='ridge-v3'
+const files=['index.html','style.css?v=3','app.js?v=3','alerts.js?v=3','woods.svg','192.png','512.png','apple.png','manifest.webmanifest','news.json']
+const scope=self.registration.scope
+self.addEventListener('install',event=>event.waitUntil((async()=>{
+  const cache=await caches.open(cacheName)
+  await cache.addAll(files.map(file=>new Request(new URL(file,scope),{cache:'reload'})))
+  await self.skipWaiting()
 })()))
-self.addEventListener('fetch',e=>{
-  const url=new URL(e.request.url)
-  if(url.origin!==location.origin || e.request.method!=='GET')return
-  e.respondWith((async()=>{
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+  const old=(await caches.keys()).filter(name=>/^ridge-v[0-9]+$/.test(name)&&name!==cacheName)
+  await self.clients.claim()
+  if(!old.length)return
+  await Promise.all(old.map(name=>caches.delete(name)))
+  // Legacy pages have no controllerchange listener. Reopen them once.
+  const windows=await self.clients.matchAll({type:'window'})
+  for(const client of windows){
+    if(client.url.startsWith(scope))client.navigate(client.url).catch(()=>{})
+  }
+})()))
+self.addEventListener('fetch',event=>{
+  const req=event.request
+  if(!req.url.startsWith(scope)||req.method!=='GET')return
+  const path=new URL(req.url).pathname.slice(new URL(scope).pathname.length)
+  const home=req.mode==='navigate'&&(path===''||path==='index.html')
+  const news=path==='news.json'
+  event.respondWith((async()=>{
     const cache=await caches.open(cacheName)
-    const cached=await cache.match(e.request,{ignoreSearch:true})
-    if(cached&&!url.pathname.endsWith('/news.json')){
-      e.waitUntil(fetch(e.request).then(res=>res.ok && cache.put(e.request,res)).catch(()=>{}))
-      return cached
-    }
+    if(!home&&!news)return (await cache.match(req))||fetch(req)
+    // Always revalidate the page and feed online, even on a normal launch.
+    const key=home?'index.html':'news.json'
     try{
-      const res=await fetch(e.request)
-      if(res.ok && url.pathname.endsWith('/news.json')){
-        if(!(await res.clone().json()).items)throw Error()
-        await cache.put(e.request,res.clone())
+      const response=await fetch(req,{cache:'no-store',signal:AbortSignal.timeout(8000)})
+      if(response.ok && (home?response.headers.get('content-type')?.includes('text/html'):
+          Array.isArray((await response.clone().json()).items))){
+        if(news)await cache.put(key,response.clone()).catch(()=>{})
+        return response
       }
-      return res.ok?res:cached||res
-    }catch{return cached||Response.error()}
+    }catch{/* The installed interface and last good feed work offline. */}
+    return (await cache.match(key))||Response.error()
   })())
 })
 self.addEventListener('push',event=>{

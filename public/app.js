@@ -202,7 +202,7 @@ function railPage(c){
   }
 }
 $('#sources').onclick=()=>navigate('Sources')
-if($('#bell'))$('#bell').innerHTML=icon('Alerts')
+$('#bell').innerHTML=icon('Alerts')+'Alerts'
 $('#bell').onclick=()=>navigate('Alerts')
 for(const key of ['Feed','Events','Openings','Metra','Saved']){
   const b=el('button')
@@ -257,4 +257,14 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden && page!==
 setInterval(()=>{if(!document.hidden && page!=='Alerts')update()},300000)
 if(location.hash==='#alerts')page='Alerts'
 update()
-if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js')
+if('serviceWorker' in navigator){
+  const registration=navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'})
+  async function checkVersion(){
+    if(!navigator.onLine || document.hidden)return
+    try{await (await registration).update()}catch{/* Keep the offline version. */}
+  }
+  document.addEventListener('visibilitychange',checkVersion)
+  window.addEventListener('online',checkVersion)
+  $('#refresh').addEventListener('click',checkVersion)
+  registration.catch(()=>toast('Offline access unavailable. Reopen while online.'))
+}
